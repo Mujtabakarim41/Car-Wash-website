@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 210" width="920" height="210" role="img" aria-label="4-stage car wash workflow: Pre-Rinse, Foam and Wash, Rinse and Dry, Interior and Finishing">
+  <rect width="920" height="210" rx="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Stage 1 -->
+  <g transform="translate(24, 24)">
+    <rect width="194" height="162" rx="14" fill="#FFFFFF" stroke="#00A6D6" stroke-width="2"/>
+    <circle cx="97" cy="48" r="24" fill="#E6F7FC"/>
+    <text x="97" y="55" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0077A8">01</text>
+    <text x="97" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0B2545">Pre-Rinse</text>
+    <text x="97" y="121" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">High-pressure water clears</text>
+    <text x="97" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">loose mud, dust &amp; road grit</text>
+  </g>
+  <!-- Arrow 1 -->
+  <path d="M225 105 L245 105 M238 97 L246 105 L238 113" stroke="#00A6D6" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(250, 24)">
+    <rect width="194" height="162" rx="14" fill="#FFFFFF" stroke="#00A6D6" stroke-width="2"/>
+    <circle cx="97" cy="48" r="24" fill="#E6F7FC"/>
+    <text x="97" y="55" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0077A8">02</text>
+    <text x="97" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0B2545">Foam &amp; Wash</text>
+    <text x="97" y="121" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Car shampoo foam &amp; separate</text>
+    <text x="97" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">mitts for wheels vs. body</text>
+  </g>
+  <!-- Arrow 2 -->
+  <path d="M451 105 L471 105 M464 97 L472 105 L464 113" stroke="#00A6D6" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(476, 24)">
+    <rect width="194" height="162" rx="14" fill="#FFFFFF" stroke="#00A6D6" stroke-width="2"/>
+    <circle cx="97" cy="48" r="24" fill="#E6F7FC"/>
+    <text x="97" y="55" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0077A8">03</text>
+    <text x="97" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0B2545">Rinse &amp; Dry</text>
+    <text x="97" y="121" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">Clean water flush followed by</text>
+    <text x="97" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#475569">microfiber towel / blower dry</text>
+  </g>
+  <!-- Arrow 3 -->
+  <path d="M677 105 L697 105 M690 97 L698 105 L690 113" stroke="#00A6D6" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(702, 24)">
+    <rect width="194" height="162" rx="14" fill="#0B2545"/>
+    <circle cx="97" cy="48" r="24" fill="#F59E0B"/>
+    <text x="97" y="55" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0B2545">04</text>
+    <text x="97" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Interior &amp; Finish</text>
+    <text x="97" y="121" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#CBD5E1">Vacuum, glass &amp; dash wipe,</text>
+    <text x="97" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#CBD5E1">plus tire &amp; trim dressing</text>
+  </g>
+</svg>

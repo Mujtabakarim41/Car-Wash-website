@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" role="img" aria-label="Deep detailing, foam wash, and wax polish illustration">
+  <defs>
+    <linearGradient id="detBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#005B8A"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+    <linearGradient id="foamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="260" rx="18" fill="url(#detBg)"/>
+  <circle cx="110" cy="110" r="100" fill="#38BDF8" opacity="0.16"/>
+
+  <!-- Spray Bottle -->
+  <g transform="translate(88, 66)">
+    <rect x="18" y="54" width="66" height="92" rx="16" fill="#00A6D6"/>
+    <rect x="36" y="34" width="30" height="24" rx="4" fill="#E2E8F0"/>
+    <path d="M22 20 L84 20 L88 34 L36 34 L22 26 Z" fill="#FFFFFF"/>
+    <path d="M36 34 L20 56" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+    <rect x="28" y="84" width="46" height="32" rx="6" fill="#FFFFFF" opacity="0.9"/>
+    <text x="51" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="800" fill="#0B2545">WAX</text>
+    <!-- Spray Mist -->
+    <g fill="#E0F7FF" opacity="0.85">
+      <circle cx="102" cy="18" r="2.5"/>
+      <circle cx="116" cy="10" r="3"/>
+      <circle cx="116" cy="24" r="2.5"/>
+      <circle cx="132" cy="18" r="3.5"/>
+      <circle cx="130" cy="5" r="2"/>
+      <circle cx="130" cy="31" r="2"/>
+    </g>
+  </g>
+
+  <!-- Microfiber Towel & Shine -->
+  <g transform="translate(226, 86)">
+    <path d="M18 46 Q48 16 94 34 L126 88 Q82 114 26 98 Z" fill="#FDE047"/>
+    <path d="M32 58 Q60 36 96 50 L114 82 Q82 102 42 90 Z" fill="#F59E0B" opacity="0.45"/>
+    <!-- Shine sparkles -->
+    <path d="M126 12 L131 27 L146 32 L131 37 L126 52 L121 37 L106 32 L121 27 Z" fill="#FFFFFF"/>
+    <path d="M24 12 L27 21 L36 24 L27 27 L24 36 L21 27 L12 24 L21 21 Z" fill="#7DD3FC"/>
+  </g>
+
+  <!-- Bubbles -->
+  <circle cx="290" cy="196" r="18" fill="url(#foamGrad)" opacity="0.85"/>
+  <circle cx="316" cy="186" r="12" fill="url(#foamGrad)" opacity="0.9"/>
+  <circle cx="334" cy="200" r="9" fill="url(#foamGrad)" opacity="0.75"/>
+
+  <text x="36" y="42" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" letter-spacing="1.4">INTERIOR &amp; EXTERIOR SHINE</text>
+  <text x="36" y="232" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#E0F2FE">Foam Cannon, Trim Care &amp; Wax Polish</text>
+</svg>
