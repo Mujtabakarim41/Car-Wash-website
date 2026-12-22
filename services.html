@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare Go Go Wash car wash packages, detailing services, oil changes, and combo bundles in PKR.">
+  <title>Services &amp; Pricing | Go Go Wash</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="../index.html" class="brand">
+        <img src="../images/logo-mark.svg" alt="Go Go Wash Logo">
+        <div>Go Go <span>Wash</span></div>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <nav aria-label="Main navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="services.html" class="active" aria-current="page">Services &amp; Pricing</a></li>
+          <li><a href="process.html">Process &amp; Safety</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+          <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Services &amp; Pricing Table</h1>
+        <p>Transparent sample packages for exterior washes, deep detailing, mineral and full synthetic oil changes, and value combos. Filter by category below to compare inclusions, estimated duration, and PKR pricing.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice-banner">
+          <strong>Note:</strong> Prices and durations listed below are sample project placeholders based on Sedan/Hatchback baseline vehicles. See the vehicle size table below for SUV and Pickup/Van adjustments.
+        </div>
+
+        <!-- JS Category Filter Controls -->
+        <div class="filter-bar">
+          <div class="filter-buttons" role="group" aria-label="Filter service packages by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Services</button>
+            <button type="button" class="filter-btn" data-filter="wash" aria-pressed="false">Car Wash</button>
+            <button type="button" class="filter-btn" data-filter="detailing" aria-pressed="false">Detailing</button>
+            <button type="button" class="filter-btn" data-filter="oil" aria-pressed="false">Oil Service</button>
+            <button type="button" class="filter-btn" data-filter="bundle" aria-pressed="false">Bundles</button>
+          </div>
+          <span id="service-count" class="result-count" aria-live="polite">Showing 7 packages</span>
+        </div>
+
+        <!-- Mandatory Structured HTML Table -->
+        <div class="table-wrapper">
+          <table id="services-table">
+            <caption>Go Go Wash &mdash; Service Packages &amp; Sample Pricing (PKR)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Service / Package</th>
+                <th scope="col">Category</th>
+                <th scope="col">Key Inclusions</th>
+                <th scope="col">Est. Time</th>
+                <th scope="col">Price (PKR)</th>
+                <th scope="col">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-category="wash">
+                <th scope="row">Express Exterior Wash</th>
+                <td><span class="badge badge-blue">Car Wash</span></td>
+                <td>High-pressure pre-rinse, foam/shampoo wash, clean water rinse, microfiber dry</td>
+                <td>20 min</td>
+                <td class="price-cell">800</td>
+                <td><a href="booking.html?service=Express%20Exterior%20Wash">Book &rarr;</a></td>
+              </tr>
+              <tr data-category="wash">
+                <th scope="row">Standard Full Service</th>
+                <td><span class="badge badge-blue">Car Wash + Interior</span></td>
+                <td>Exterior wash &amp; dry, wheel/tire clean, interior vacuum, dashboard &amp; glass wipe</td>
+                <td>40 min</td>
+                <td class="price-cell">1,500</td>
+                <td><a href="booking.html?service=Standard%20Full%20Service">Book &rarr;</a></td>
+              </tr>
+              <tr data-category="detailing">
+                <th scope="row">Deep Detailing Package</th>
+                <td><span class="badge badge-navy">Detailing</span></td>
+                <td>Full wash, interior stain/trim detailing, tire dressing, protective wax/polish</td>
+                <td>90 min</td>
+                <td class="price-cell">3,500</td>
+                <td><a href="booking.html?service=Deep%20Detailing%20Package">Book &rarr;</a></td>
+              </tr>
+              <tr data-category="oil">
+                <th scope="row">Mineral Oil Change</th>
+                <td><span class="badge badge-amber">Oil Service</span></td>
+                <td>Drain old oil, replace oil filter, top up conventional oil, check fluid levels</td>
+                <td>25 min</td>
+                <td class="price-cell">3,200</td>
+                <td><a href="booking.html?service=Mineral%20Oil%20Change">Book &rarr;</a></td>
+              </tr>
+              <tr data-category="oil">
+                <th scope="row">Synthetic Oil Change</th>
+                <td><span class="badge badge-amber">Oil Service</span></td>
+                <td>Drain old oil, replace oil filter, fill full synthetic oil, inspect dipstick &amp; leaks</td>
+                <td>30 min</td>
+                <td class="price-cell">5,800</td>
+                <td><a href="booking.html?service=Synthetic%20Oil%20Change">Book &rarr;</a></td>
+              </tr>
+              <tr data-category="bundle">
+                <th scope="row">Wash + Oil Combo (Mineral)</th>
+                <td><span class="badge badge-teal">Bundle</span></td>
+                <td>Standard Full Service wash + Mineral Oil Change (filter &amp; oil check included)</td>
+                <td>55 min</td>
+                <td class="price-cell">4,400 <span class="saving-note">Save PKR 300</span></td>
+                <td><a href="booking.html?service=Wash%20%2B%20Oil%20Combo%20(Mineral)">Book &rarr;</a></td>
+              </tr>
+              <tr data-category="bundle">
+                <th scope="row">Wash + Oil Combo (Synthetic)</th>
+                <td><span class="badge badge-teal">Bundle</span></td>
+                <td>Standard Full Service wash + Full Synthetic Oil Change (filter &amp; oil check included)</td>
+                <td>55 min</td>
+                <td class="price-cell">6,900 <span class="saving-note">Save PKR 400</span></td>
+                <td><a href="booking.html?service=Wash%20%2B%20Oil%20Combo%20(Synthetic)">Book &rarr;</a></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="6">Combo savings compare bundle price against booking Standard Full Service (PKR 1,500) + oil service separately. Oil pricing varies slightly by engine capacity and grade.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secondary Reference Tables -->
+    <section class="section section-alt">
+      <div class="container grid-2">
+        <div class="table-wrapper">
+          <table style="min-width: 100%;">
+            <caption>Vehicle Size Adjustment (Wash, Detailing &amp; Combos)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Vehicle Type</th>
+                <th scope="col">Adjustment</th>
+                <th scope="col">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Hatchback</th>
+                <td class="price-cell">+PKR 0</td>
+                <td>Standard base pricing</td>
+              </tr>
+              <tr>
+                <th scope="row">Sedan</th>
+                <td class="price-cell">+PKR 0</td>
+                <td>Standard base pricing</td>
+              </tr>
+              <tr>
+                <th scope="row">SUV / Crossover</th>
+                <td class="price-cell">+PKR 300</td>
+                <td>Extra wash/vacuum surface area</td>
+              </tr>
+              <tr>
+                <th scope="row">Pickup / Van</th>
+                <td class="price-cell">+PKR 500</td>
+                <td>Larger cabin &amp; exterior panels</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrapper">
+          <table style="min-width: 100%;">
+            <caption>Optional Workshop Add-Ons</caption>
+            <thead>
+              <tr>
+                <th scope="col">Add-On Service</th>
+                <th scope="col">Est. Time</th>
+                <th scope="col">Sample Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Pet Hair Removal</th>
+                <td>15 min</td>
+                <td class="price-cell">PKR 500</td>
+              </tr>
+              <tr>
+                <th scope="row">Engine Bay Wipe-Down</th>
+                <td>15 min</td>
+                <td class="price-cell">PKR 700</td>
+              </tr>
+              <tr>
+                <th scope="row">AC Vent Sanitization</th>
+                <td>10 min</td>
+                <td class="price-cell">PKR 600</td>
+              </tr>
+              <tr>
+                <th scope="row">Headlight Polish (Pair)</th>
+                <td>25 min</td>
+                <td class="price-cell">PKR 1,200</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>Need an Exact Quote for Your Vehicle?</h2>
+            <p>Use our interactive booking estimator to calculate package cost and pick a time slot.</p>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Open Booking Form</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Go Go Wash</h3>
+          <p>Fast, safe, and thorough car washing, deep detailing, and express engine oil change services built for everyday drivers.</p>
+          <p style="margin-top:0.6rem;"><strong>Academic Project:</strong> EE-109203 Applications of ICT<br>Group 14 &middot; Section EE 25B &middot; IST Islamabad</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="process.html">Wash Process &amp; Safety</a></li>
+            <li><a href="booking.html">Book an Appointment</a></li>
+            <li><a href="about.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Hours &amp; Contact</h3>
+          <ul class="footer-links">
+            <li>Mon – Sat: 8:30 AM – 8:00 PM</li>
+            <li>Sunday: 10:00 AM – 6:00 PM</li>
+            <li>Demo Phone: +92 300 0000014</li>
+            <li>Email: info@gogowash.pk</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Go Go Wash &mdash; Group 14, Section EE 25B. Prices &amp; bookings shown are for project demonstration.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>
